@@ -148,7 +148,7 @@ body{
     font-weight: 500;
 }
 
-@media(max-width: 1000px){
+@media(max-width: 1200px){
     .cabecalho{
         padding: 5%;
     }
